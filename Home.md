@@ -8,3 +8,6 @@ Welcome to the GWAS wiki!
 | March 26      |               |               |               |
 | April 2       |               |               |               |
 | April 9       |               |               |               |
+| April 16      |               |               |               |
+| April 23      |               |               |               |
+| April 30      |               |               |               |
