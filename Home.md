@@ -16,6 +16,7 @@ filtered results without related individuals (with PCA)
 
 https://github.com/WheelerLab/GWAS_QC/tree/master/review_articles
 
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1950838/
 
 **QC of Sample:**
 
