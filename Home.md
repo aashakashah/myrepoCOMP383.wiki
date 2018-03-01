@@ -10,10 +10,23 @@ Welcome to the GWAS wiki!
 https://github.com/WheelerLab/GWAS_QC/tree/master/review_articles
 
 
+**QC of Sample:**
+
 Check Gender
+
+Determine relatedness (PCA)? IMD plot?
+
+call rate
+
+check heterozygosity
+
+
+**QC of individual SNPs**
+
 Remove SNPs that are not in HW Equilibrium
-Determine relatedness (PCA)
-genotype efficiency call rate
+
+call rate (remove in less than 99%)
+
 set minor allele frequency
 
 
