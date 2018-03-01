@@ -2,8 +2,15 @@ Welcome to the GWAS wiki!
 
 **Input:**
 
+PLINK files in .bed/.fam/.bim format
 
 **Output:**
+
+IBD relatedness estimates
+
+IBD plots
+
+filtered results without related individuals (with PCA)
 
 **Articles:**
 
