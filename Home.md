@@ -1,5 +1,13 @@
 Welcome to the GWAS wiki!
 
+**Input:**
+
+
+**Output:**
+
+**Articles:**
+
+
 
 # Tentative Schedule
 
