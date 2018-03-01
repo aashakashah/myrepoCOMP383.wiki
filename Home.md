@@ -1,13 +1,15 @@
 Welcome to the GWAS wiki!
 
+
+# Tentative Schedule
+
 | Week          | Aashaka       | Alex          |Vidya          |
 | ------------- | ------------- | ------------- | ------------- |
-| March 5       | Content Cell  | Content Cell  |               |
-| March 12      | Content Cell  | Content Cell  |               |
-| March 19      |               |               |               |
-| March 26      |               |               |               |
-| April 2       |               |               |               |
-| April 9       |               |               |               |
-| April 16      |               |               |               |
-| April 23      |               |               |               |
-| April 30      |               |               |               |
+| March 5       |intro presentation slides, read articles|intro presentation slides, read articles|intro presentation slides, read articles|
+| March 12 (intro presentation March 13)|               |               |               |
+| March 19 (repo check #2 March 22)|               |               |               |
+| March 26 (progress presentation March 29)|               |               |               |
+| April 2 (repo check #3 April 5)|               |               |               |
+| April 9 (progress presentation April 12)|               |               |               |
+| April 16 (repo check #4 April 19)|               |               |               |
+| April 23      |Final Presetations |Final Presetations|Final Presetations|
