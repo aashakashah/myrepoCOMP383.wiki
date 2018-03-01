@@ -10,6 +10,14 @@ Welcome to the GWAS wiki!
 https://github.com/WheelerLab/GWAS_QC/tree/master/review_articles
 
 
+Check Gender
+Remove SNPs that are not in HW Equilibrium
+Determine relatedness (PCA)
+genotype efficiency call rate
+set minor allele frequency
+
+
+
 # Tentative Schedule
 
 | Week          | Aashaka       | Alex          |Vidya          |
